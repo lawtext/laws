@@ -7,7 +7,7 @@ menu: {main: {weight: 3, pre: "<i class='fa-solid fa-building'></i>" }}
 ---
 
 <details class="doc-details">
-<summary><strong>行政法规</strong>统计：共有873件，其中有效共619件</summary>
+<summary><strong>行政法规</strong>统计：共有883件，其中有效共616件</summary>
 {{% pageinfo %}}
 
 **行政法规**说明：
@@ -29,11 +29,11 @@ menu: {main: {weight: 3, pre: "<i class='fa-solid fa-building'></i>" }}
 
 ---
 
-**行政法规** 相关文本共有873件，其中：
+**行政法规** 相关文本共有883件，其中：
 
-- 尚未生效: 3
-- 有效: 619
-- 已修改: 146
+- 尚未生效: 4
+- 有效: 616
+- 已修改: 158
 - 已废止: 83
 - 未知: 22
 
